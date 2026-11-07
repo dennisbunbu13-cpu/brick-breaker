@@ -56,5 +56,5 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "lectia 10.sln"
+    "dotnet.defaultSolution": "brick-breaker(good).sln"
 }
